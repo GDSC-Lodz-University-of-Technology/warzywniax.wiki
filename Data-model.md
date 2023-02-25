@@ -59,12 +59,6 @@ interface Shop {
 * **location.photoUrl** - optional URL to a photo
 * **location.primary** - whether the location is the main location of this shop
 
----
-> There are 3 ways to maintain data structure in a NoSQL database.
-> 1. ???
-> 2. Use references
-> 3. Use denormalization (https://stackoverflow.com/questions/54258303/what-is-denormalization-in-firebase-cloud-firestore) and embrace the duplication of data
-
 # Offer
 
 ## Schema
