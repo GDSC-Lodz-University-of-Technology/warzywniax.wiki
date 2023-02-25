@@ -6,11 +6,11 @@
 interface Product  {
   UUID: string;
   name: string;
-  description: string;
   shopId: string;
   photoUrl: string;
   categories: string[];
   quantityUnit: string;
+  description?: string;
 }
 ```
 
@@ -84,6 +84,10 @@ interface Offer {
 
 * **UUID** →
 * **shopID** → id of the shop that's owns the offer
+* **productID** → id of the product associated with offer
+* **unitPrice** → price of single product in offer
+* **productsInOffer** → total number of products in offer
+* **description** → optional offer description
 
 
 # User
