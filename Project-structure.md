@@ -7,7 +7,6 @@
 ├── public
 └── src
     ├── common
-    ├── assets
     ├── configs
     ├── locales
     ├── router
@@ -90,6 +89,45 @@ utils
 
 Directory contains all helper functions that can be used across whole application
 
+## ***src/configs***
+
+```
+components
+├── mui.config.ts
+└── firebase.config.ts
+```
+
+Directory contains all 3rd party libraries configurations
+
+## ***src/locales***
+
+```
+locales
+├── pl
+│   ├── component-a.json
+│   └── component-b.json
+├── en
+│   ├── component-a.json
+│   └── component-b.json
+└── i18n.ts
+```
+
+Directory contains all available translations for the application
+
+## ***src/router***
+
+```
+router
+├── router.tsx
+├── offers.route.tsx
+└── shops.route.ts
+```
+
+Directory contains routing table for the application where:
+
+- **`router.tsx`** → main router configuration exposed for `RouterProvider`
+- **`[routingTreeName].route.ts`** → file containing all routing information for set of associated routing paths 
+
 ## ***src/components***
 
 ```
@@ -99,7 +137,7 @@ components
     └── ComponentA.types.ts
 ```
 
-Directory contains all components that can be used in ***templates** ***views*** or another components. Single component
+Directory contains all components that can be used in ***templates** ***pages*** or another components. Single component
 should have:
 
 - **`[ComponentName].tsx`** → template and component logic
