@@ -5,7 +5,7 @@ interface Shop {
   id: string;
   name: string;
   description: string;
-  owner: Omit<User, 'email' | 'password' | 'userType'>;
+  owner: Omit<User, 'email' | 'password' | 'userType'>; // This is a Firebase Map field
   mainLocation: Required<Location>; // This is a Firebase Map field
   locations: Location[]; // Every shop contains sub-collection of locations
   products: Product[]; // Every shop contains sub-collection of available products
