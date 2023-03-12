@@ -78,7 +78,7 @@ interface Offer {
   description?: string;
 }
 
-type BaseShopInfo = Pick<Shop, 'id' | 'name'> && Required<Omit<Location, 'description'>>;
+type BaseShopInfo = Pick<Shop, 'id' | 'name'> && Required<Omit<Location, 'description' | 'id' | 'photoUrl'>>;
 ```
 
 ### Validation
