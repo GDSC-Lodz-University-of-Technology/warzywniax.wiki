@@ -47,7 +47,7 @@ interface Location {
 `Products` is sub-collection of `Shops` collection.
 
 ```ts
-interface ProductSubCollection  {
+interface Product  {
   id: string;
   name: string;
   photoUrl: string;
@@ -69,7 +69,7 @@ interface ProductSubCollection  {
 # Offers Collection Schema
 
 ```typescript
-interface OfferCollection {
+interface Offer {
   id: string;
   unitPrice: number;
   baseProductInfo: ProductSubCollection; // This is Firebase Map field
