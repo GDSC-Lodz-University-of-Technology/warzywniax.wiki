@@ -28,8 +28,7 @@ interface Shop {
 ```typescript
 interface Location {
   id: string;
-  lat: number;
-  lng: number;
+  geoPoint: GeoPoint; //Firebase GeoPoint
   description?: string;
   photoUrl?: string;
 }
