@@ -36,8 +36,7 @@ interface Location {
 
 ### Validation
 
-* **lat** - shop geo latitude
-* **lng** - shop geo longitude
+* **geoPoint** - shop geo latitude and longitude
 * **description** - how to reach the shop, additional tips on how to find shop
 * **photoUrl** - optional url to photo of the shop under given location from Firebase Storage Bucket
 
