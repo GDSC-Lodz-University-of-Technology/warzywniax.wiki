@@ -7,10 +7,17 @@ interface Shop {
   id: string;
   name: string;
   description: string;
-  owner: Omit<User, 'email' | 'password' | 'userType'>; // This is a Firebase Map field
+  owner: ShopOwner; // This is a Firebase Map field
   mainLocation: Required<Location>; // This is a Firebase Map field
   locations: Location[]; // Every shop contains sub-collection of locations
   products: Product[]; // Every shop contains sub-collection of available products
+}
+
+interface ShopOwner {
+  id: string;
+  firstName: string;
+  lastName: string;
+  avatarUrl: string;
 }
 ```
 
@@ -84,7 +91,29 @@ interface Offer {
   description?: string;
 }
 
-type BaseShopInfo = Pick<Shop, 'id' | 'name'> && Required<Omit<Location, 'description' | 'id' | 'photoUrl'>>;
+interface BaseProductInfo {
+  id: string;
+  photoUrl: string;
+  quantityUnit: string;
+  categories: ProductCategory[];
+}
+
+interface BaseShopInfo {
+  shopId: string;
+  name: string;
+  locationId: string;
+  geoPoint: GeoPoint;
+}
+
+enum ProductCategory {
+  FRUITS = 0,
+  VEGETABLES = 1,
+  JUICES = 2,
+  JAM = 3,
+  NUTS = 4,
+  HERBS = 5,
+  OTHER = 6,
+}
 ```
 
 ### Validation
@@ -113,8 +142,8 @@ interface User {
 }
 
 enum UserType {
-  USER = 'USER',
-  FARMER = 'FARMER'
+  USER = 0,
+  DEALER = 1
 }
 ```
 
