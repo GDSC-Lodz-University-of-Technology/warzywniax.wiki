@@ -1,4 +1,6 @@
-# Shops Collection Schema
+# Shops Collection
+
+### Schema
 
 ```ts
 interface Shop {
@@ -21,9 +23,11 @@ interface Shop {
 * **mainLocation** - shop main location
 * **locations** - sub-collection of all other locations (we can think about limiting it to `n` max locations)
 
-## Locations Sub-Collection Schema
+## Locations Sub-Collection
 
 `Locations` is sub-collection of `Shops` collection.
+
+### Schema
 
 ```typescript
 interface Location {
@@ -40,9 +44,11 @@ interface Location {
 * **description** - how to reach the shop, additional tips on how to find shop
 * **photoUrl** - optional url to photo of the shop under given location from Firebase Storage Bucket
 
-## Products Sub-Collection Schema
+## Products Sub-Collection
 
 `Products` is sub-collection of `Shops` collection.
+
+### Schema
 
 ```ts
 interface Product  {
@@ -64,7 +70,9 @@ interface Product  {
 * **categories** - all categories products can fit in
 * **quantityUnit** - unit of product needed to calculate total price for the offer, for example `kg` → `kg/PLN`
 
-# Offers Collection Schema
+# Offers Collection
+
+### Schema
 
 ```typescript
 interface Offer {
@@ -89,7 +97,9 @@ type BaseShopInfo = Pick<Shop, 'id' | 'name'> && Required<Omit<Location, 'descri
 * **description** - optional offer description
 
 
-# Users Collection Schema
+# Users Collection
+
+### Schema
 
 ```typescript
 interface User {
