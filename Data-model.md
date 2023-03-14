@@ -143,7 +143,7 @@ interface User {
 
 enum UserType {
   USER = 0,
-  DEALER = 1
+  VENDOR = 1
 }
 ```
 
