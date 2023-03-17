@@ -30,6 +30,10 @@ Directory contains git-hooks scripts that are run on certain git lifecycles
 
 Directory contains public assets of the application, like images/global-styles...
 
+## ***fierebase/***
+
+Directory contains Firebase configs like security rules and indexes and also emulators configs for dev needs
+
 ## ***src/common/***
 
 ```
@@ -90,15 +94,15 @@ utils
 
 Directory contains all helper functions that can be used across whole application
 
-## ***src/configs***
+## ***src/mui***
 
 ```
-components
+mui
 ├── mui.config.ts
-└── firebase.config.ts
+└── colors.ts
 ```
 
-Directory contains all 3rd party libraries configurations
+Directory contains mui configuration files
 
 ## ***src/locales***
 
