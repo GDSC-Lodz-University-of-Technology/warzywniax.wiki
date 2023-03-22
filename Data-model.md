@@ -95,7 +95,7 @@ interface BaseProductInfo {
 }
 
 interface BaseShopInfo {
-  shopId: string; // reference to single shop document from shops collection
+  shopId: DocumentReference; // reference to single shop document from shops collection
   name: string;
   locationId: string;
   geoPoint: GeoPoint;
