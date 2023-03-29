@@ -96,8 +96,9 @@ interface BaseProductInfo {
 
 interface BaseShopInfo {
   shopId: DocumentReference; // reference to single shop document from shops collection
-  name: string;
+  shopOwnerId: string;
   locationId: string;
+  name: string;
   geoPoint: GeoPoint;
 }
 
@@ -114,7 +115,8 @@ enum ProductCategory {
 
 ### Validation
 
-* **shopID** - id of the shop that's owns the offer
+* **shopID** - id of the shop that's the offer is assigned to
+* **shopID** - id of the shop owner who created this offer
 * **productID** - id of the product associated with offer
 * **unitPrice** - price of single product in offer
 * **productsInOffer** - total number of products in offer
