@@ -119,33 +119,3 @@ enum ProductCategory {
 * **unitPrice** - price of single product in offer
 * **productsInOffer** - total number of products in offer
 * **description** - optional offer description
-
-
-# Users Collection
-
-### Schema
-
-```typescript
-interface User {
-  firstName: string;
-  lastName: string;
-  avatarUrl: string;
-  email: string;
-  password: string;
-  type: UserType;
-}
-
-enum UserType {
-  USER = 0,
-  VENDOR = 1
-}
-```
-
-### Validation
-
-* **firstName** → user first name
-* **lastName** → user last name
-* **avatarUrl** - url to user picture from Firebase Storage Bucket
-* **email** → user email address
-* **password** → hashed password
-* **userType** → user privileges farmer or regular user
