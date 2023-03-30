@@ -89,6 +89,7 @@ interface Offer {
 
 interface BaseProductInfo {
   id: DocumentReference; // reference to single product document from shops/{shop_id}/products sub-collection
+  name: string;
   photoUrl: string;
   quantityUnit: string;
   categories: ProductCategory[];
