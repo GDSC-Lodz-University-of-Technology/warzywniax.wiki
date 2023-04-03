@@ -3,10 +3,10 @@
 ## Vendor user:
 
 * **email**: ***`vendor@test.com`***
-* **password**: ***`admin`***
+* **password**: ***`admin1234`***
 
 ## Regular user:
 
 
 * **email**: ***`regular@test.com`***
-* **password**: ***`admin`***
+* **password**: ***`admin1234`***
