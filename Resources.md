@@ -1,7 +1,3 @@
-# Project resources
-
-Here you can find links to all the tools and technologies we are using in our application
-
 ## Designs
 
 - **[Figma](https://www.figma.com/file/YxUubNoDenfX6gcApngVAS/%F0%9F%A5%92WARZYWANIX-team-library?node-id=515%3A3&t=ZqyH5UWK65TVim2n-1)**
